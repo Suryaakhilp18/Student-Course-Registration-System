@@ -1,0 +1,1933 @@
+{
+ "plan": [
+  [
+   {
+    "code": "2501MA01",
+    "title": "Linear Algebra & Calculus",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501PH02",
+    "title": "Modern Physics",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501CS01",
+    "title": "Programming for Problem Solving Using C",
+    "credits": 4,
+    "matches": {
+     "4": 4,
+     "10": 3,
+     "13": 2,
+     "14": 8,
+     "16": 5,
+     "17": 10,
+     "37": 3,
+     "42": 5,
+     "47": 5,
+     "48": 2,
+     "51": 8,
+     "54": 7,
+     "55": 3,
+     "56": 1,
+     "58": 1,
+     "64": 4
+    }
+   },
+   {
+    "code": "2501IT01",
+    "title": "Business Intelligence Lab",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "2501ME01",
+    "title": "Engineering Graphics",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501EC95",
+    "title": "Digital Logic Design",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501EN01",
+    "title": "Essential Cognitive Skills for Engineers",
+    "credits": 1,
+    "matches": {}
+   },
+   {
+    "code": "2501UC07",
+    "title": "Design Thinking using AI",
+    "credits": 1,
+    "matches": {}
+   }
+  ],
+  [
+   {
+    "code": "2501MA02",
+    "title": "Differential Equations & Vector Calculus",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501CS03",
+    "title": "Data Structures",
+    "credits": 4,
+    "matches": {
+     "4": 5,
+     "12": 13,
+     "13": 4,
+     "14": 3,
+     "16": 2,
+     "17": 5,
+     "22": 4,
+     "34": 6,
+     "38": 1,
+     "41": 2,
+     "42": 4,
+     "46": 4,
+     "47": 4,
+     "48": 2,
+     "50": 4,
+     "54": 1,
+     "55": 1,
+     "58": 1,
+     "64": 4
+    }
+   },
+   {
+    "code": "2501IT42",
+    "title": "Programming with Python",
+    "credits": 4,
+    "matches": {
+     "3": 5,
+     "10": 3,
+     "11": 8,
+     "12": 6,
+     "13": 4,
+     "14": 3,
+     "17": 3,
+     "25": 3,
+     "26": 2,
+     "44": 0,
+     "45": 1,
+     "49": 5,
+     "51": 4,
+     "53": 1,
+     "54": 4,
+     "55": 1,
+     "59": 2,
+     "64": 4
+    }
+   },
+   {
+    "code": "2501CS71",
+    "title": "Computer Organization & Architecture",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501EE01",
+    "title": "Basic Electrical & Electronics Engineering",
+    "credits": 4,
+    "matches": {}
+   },
+   {
+    "code": "2501EN02",
+    "title": "Advanced Cognitive Skills for Engineers",
+    "credits": 1,
+    "matches": {}
+   },
+   {
+    "code": "2501UC08",
+    "title": "Universal Human Values",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "2501UC11",
+    "title": "Employability Skills - I",
+    "credits": 0,
+    "matches": {}
+   },
+   {
+    "code": "2501AC01",
+    "title": "Environmental Science",
+    "credits": 0,
+    "matches": {}
+   }
+  ],
+  [
+   {
+    "code": "2501MA08",
+    "title": "Discrete Mathematics",
+    "credits": 3,
+    "matches": {
+     "20": 10,
+     "51": 3
+    }
+   },
+   {
+    "code": "2501CS08",
+    "title": "Object Oriented Programming through C++",
+    "credits": 4,
+    "matches": {
+     "2": 5,
+     "3": 6,
+     "4": 3,
+     "6": 2,
+     "18": 5,
+     "39": 1,
+     "42": 6,
+     "47": 2,
+     "48": 0,
+     "49": 5,
+     "51": 8,
+     "52": 1,
+     "54": 1,
+     "56": 1,
+     "16": -1
+    }
+   },
+   {
+    "code": "2501IT05",
+    "title": "Database Management Systems",
+    "credits": 4,
+    "matches": {
+     "2": 4,
+     "12": 12,
+     "17": 5,
+     "25": 10,
+     "30": 5,
+     "33": 1,
+     "34": 10,
+     "37": 1,
+     "38": 2,
+     "39": 1,
+     "46": 5,
+     "48": 1,
+     "50": 2,
+     "51": 8,
+     "52": 2,
+     "54": 1,
+     "57": 2,
+     "59": 1
+    }
+   },
+   {
+    "code": "2501IT07",
+    "title": "Agile Software Engineering",
+    "credits": 3,
+    "matches": {
+     "24": 2,
+     "33": 3,
+     "43": 5,
+     "64": 1,
+     "55": -1
+    }
+   },
+   {
+    "code": "2501CS10",
+    "title": "Advanced Data Structures & Algorithm Analysis",
+    "credits": 3,
+    "matches": {
+     "13": 5,
+     "22": 4,
+     "47": 4,
+     "48": 2,
+     "50": 4,
+     "51": 4,
+     "54": 6,
+     "60": 1,
+     "41": -1
+    }
+   },
+   {
+    "code": "2501UC13",
+    "title": "Employability Skills - II",
+    "credits": 0,
+    "matches": {
+     "26": -1
+    }
+   },
+   {
+    "code": "2501AI06",
+    "title": "Data Analysis Essentials",
+    "credits": 2,
+    "matches": {
+     "44": -1
+    }
+   },
+   {
+    "code": "2501AC02",
+    "title": "Constitution of India",
+    "credits": 0,
+    "matches": {}
+   }
+  ],
+  [
+   {
+    "code": "E1",
+    "title": "Minor stream / Open elective 1",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "CRT-APT",
+    "title": "CRT-Aptitude",
+    "credits": 0,
+    "matches": {}
+   },
+   {
+    "code": "2501MA09",
+    "title": "Probability & Statistics",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501IT06",
+    "title": "Java Programming",
+    "credits": 4,
+    "matches": {
+     "2": 4,
+     "3": 8,
+     "4": 6,
+     "12": 15,
+     "15": 2,
+     "16": 3,
+     "24": 5,
+     "26": 4,
+     "29": 1,
+     "34": 10,
+     "38": 1,
+     "39": 1,
+     "40": 0,
+     "42": 4,
+     "44": 0,
+     "46": 5,
+     "47": 2,
+     "48": 2,
+     "49": 7,
+     "51": 5,
+     "52": 2,
+     "54": 1,
+     "56": 1,
+     "57": 1,
+     "59": 2,
+     "64": 1
+    }
+   },
+   {
+    "code": "2501CS13",
+    "title": "Operating Systems",
+    "credits": 3,
+    "matches": {
+     "4": 4,
+     "11": 6,
+     "13": 1,
+     "14": 5,
+     "16": 1,
+     "17": 5,
+     "18": 4,
+     "24": 5,
+     "32": 4,
+     "34": 6,
+     "37": 6,
+     "39": 1,
+     "42": 3,
+     "54": 2,
+     "56": 0,
+     "58": 1,
+     "59": 3,
+     "62": 0,
+     "64": 5
+    }
+   },
+   {
+    "code": "2501AI02",
+    "title": "Artificial Intelligence",
+    "credits": 3,
+    "matches": {
+     "5": 1,
+     "8": 10,
+     "11": 2,
+     "14": 5,
+     "15": 3,
+     "19": 2,
+     "23": 10,
+     "27": 1,
+     "32": 1,
+     "35": 4,
+     "38": 1,
+     "64": 4
+    }
+   },
+   {
+    "code": "2501CS11",
+    "title": "Theory Of Computation",
+    "credits": 3,
+    "matches": {
+     "1": 6,
+     "9": 30,
+     "11": 5,
+     "13": 3,
+     "16": 2,
+     "22": 8,
+     "28": 8,
+     "30": 3,
+     "31": 8,
+     "36": 4,
+     "51": 6,
+     "60": 2
+    }
+   },
+   {
+    "code": "2501AI34",
+    "title": "Web Application Development Using MERN Stack",
+    "credits": 2,
+    "matches": {
+     "26": 2,
+     "27": 6,
+     "29": 3,
+     "40": 0,
+     "43": 2,
+     "48": 0,
+     "59": 1,
+     "61": 0
+    }
+   },
+   {
+    "code": "2501UC14",
+    "title": "Employability Skills - III",
+    "credits": 0,
+    "matches": {}
+   },
+   {
+    "code": "2501AC03",
+    "title": "Research Methodology",
+    "credits": 0,
+    "matches": {}
+   }
+  ],
+  [
+   {
+    "code": "2501CS07",
+    "title": "Computer Networks",
+    "credits": 3,
+    "matches": {
+     "4": 5,
+     "7": 5,
+     "11": 5,
+     "13": 2,
+     "17": 4,
+     "23": 6,
+     "25": 1,
+     "31": 8,
+     "42": 4,
+     "51": 8,
+     "59": 2,
+     "64": 6
+    }
+   },
+   {
+    "code": "2501IT04",
+    "title": "Compiler Design",
+    "credits": 3,
+    "matches": {
+     "11": 10,
+     "13": 4,
+     "22": 12,
+     "25": 5,
+     "28": 10,
+     "30": 4,
+     "31": 6,
+     "36": 3,
+     "50": 1,
+     "51": 9,
+     "62": 1
+    }
+   },
+   {
+    "code": "2501AI05",
+    "title": "Machine Learning",
+    "credits": 4,
+    "matches": {
+     "2": 3,
+     "5": 6,
+     "8": 15,
+     "10": 3,
+     "14": 3,
+     "15": 4,
+     "23": 10,
+     "27": 1,
+     "32": 3,
+     "40": 0,
+     "51": 3,
+     "53": 1,
+     "61": 1,
+     "62": 0,
+     "63": 0,
+     "64": 1
+    }
+   },
+   {
+    "code": "E2",
+    "title": "Minor stream / Open elective 2",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "E3",
+    "title": "Minor stream / Open elective 3",
+    "credits": 4,
+    "matches": {}
+   },
+   {
+    "code": "2501UC15",
+    "title": "Employability Skills - IV",
+    "credits": 0,
+    "matches": {}
+   },
+   {
+    "code": "2501CS17",
+    "title": "Object Oriented Analysis & Design using UML",
+    "credits": 2,
+    "matches": {
+     "29": 2,
+     "51": 3,
+     "54": 3,
+     "64": 1
+    }
+   },
+   {
+    "code": "2501CS20",
+    "title": "Summer Internship - I",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "2501AC04",
+    "title": "Intellectual Property Rights & Patents",
+    "credits": 0,
+    "matches": {}
+   }
+  ],
+  [
+   {
+    "code": "2501AI03",
+    "title": "Data Mining",
+    "credits": 3,
+    "matches": {
+     "8": 10,
+     "10": 6,
+     "32": 3,
+     "47": 1,
+     "53": 1,
+     "54": 2,
+     "61": 0
+    }
+   },
+   {
+    "code": "2501AI04",
+    "title": "Big Data Analytics",
+    "credits": 3,
+    "matches": {
+     "5": 8,
+     "10": 3,
+     "14": 4,
+     "32": 2,
+     "62": 0,
+     "64": 1
+    }
+   },
+   {
+    "code": "2501MB01",
+    "title": "Engineering Economics & Management",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "E4",
+    "title": "Minor stream / Open elective 4",
+    "credits": 4,
+    "matches": {}
+   },
+   {
+    "code": "E5",
+    "title": "Minor stream / Open elective 5",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "E6",
+    "title": "Minor stream / Open elective 6",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "E7",
+    "title": "Minor stream / Open elective 7",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501CS04",
+    "title": "Internet of Things",
+    "credits": 1,
+    "matches": {
+     "1": 6,
+     "18": 3,
+     "41": 1,
+     "58": 0,
+     "61": 0
+    }
+   },
+   {
+    "code": "2501AC05",
+    "title": "Indian Knowledge Systems",
+    "credits": 0,
+    "matches": {}
+   }
+  ],
+  [
+   {
+    "code": "2501IT03",
+    "title": "Cryptography & Network Security",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501CS15",
+    "title": "Software Architecture",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "E8",
+    "title": "Minor stream / Open elective 8",
+    "credits": 4,
+    "matches": {}
+   },
+   {
+    "code": "E9",
+    "title": "Minor stream / Open elective 9",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "E10",
+    "title": "Minor stream / Open elective 10",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501IT08",
+    "title": "Bigdata Spark",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "2501CS21",
+    "title": "Summer Internship - II",
+    "credits": 2,
+    "matches": {}
+   }
+  ],
+  [
+   {
+    "code": "2501UC09",
+    "title": "Technical Paper Publication",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "2501CS72",
+    "title": "Student Activity Based Learning",
+    "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "2501UC16",
+    "title": "Employability Skills - V",
+    "credits": 1,
+    "matches": {}
+   },
+   {
+    "code": "2501CS22",
+    "title": "Full Semester Internship",
+    "credits": 12,
+    "matches": {}
+   }
+  ]
+ ],
+ "options": [
+  {
+   "code": "2501CS32",
+   "title": "Cyber Security Essentials",
+   "credits": 3,
+   "matches": {
+    "7": 3,
+    "41": 1
+   },
+   "streams": [
+    "Network Security",
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS30",
+   "title": "Information Security Analysis & Audit",
+   "credits": 2,
+   "matches": {},
+   "streams": [
+    "Network Security",
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS23",
+   "title": "Cloud Computing",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Network Security"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS24",
+   "title": "Wireless Networks",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Network Security",
+    "Mobile Application Development"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS25",
+   "title": "Cloud IoT & Edge ML",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Network Security",
+    "Mobile Application Development"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS28",
+   "title": "Ethical Hacking",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Network Security",
+    "Mobile Application Development"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS27",
+   "title": "Digital Forensics",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Network Security"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS26",
+   "title": "Block Chain Technologies",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Network Security"
+   ],
+   "prereq": "CSE"
+  },
+  {
+   "code": "2501CS31",
+   "title": "Cyber Laws",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Network Security",
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS33",
+   "title": "Secure Coding Techniques",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Network Security",
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501AI07",
+   "title": "Computer Vision",
+   "credits": 3,
+   "matches": {
+    "9": 10,
+    "52": 1,
+    "57": 0,
+    "59": 0,
+    "64": 1
+   },
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "DAE"
+  },
+  {
+   "code": "2501AI14",
+   "title": "Soft Computing",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "AI"
+  },
+  {
+   "code": "2501AI10",
+   "title": "Natural Language Processing",
+   "credits": 4,
+   "matches": {
+    "36": 4,
+    "45": 1
+   },
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "DAE"
+  },
+  {
+   "code": "2501AI11",
+   "title": "Deep Learning",
+   "credits": 4,
+   "matches": {
+    "8": 15,
+    "9": 4,
+    "10": 2,
+    "27": 2,
+    "31": 2,
+    "32": 5,
+    "49": 4,
+    "51": 6,
+    "53": 1,
+    "61": 0,
+    "62": 0,
+    "63": 0
+   },
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "DAE"
+  },
+  {
+   "code": "2501AI13",
+   "title": "Recommender Systems",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "DAE"
+  },
+  {
+   "code": "2501AI09",
+   "title": "Reinforcement Learning",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "ML"
+  },
+  {
+   "code": "2501AI16",
+   "title": "Prompt Engineering & GenAI",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "ML"
+  },
+  {
+   "code": "2501AI15",
+   "title": "AI Chatbot",
+   "credits": 2,
+   "matches": {},
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "DAE"
+  },
+  {
+   "code": "2501AI17",
+   "title": "Federated Machine Learning",
+   "credits": 2,
+   "matches": {},
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "ML"
+  },
+  {
+   "code": "2501AI08",
+   "title": "Expert Systems",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Machine Intelligence"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS12",
+   "title": "NoSQL Databases",
+   "credits": 2,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS34",
+   "title": "Fundamentals of Data Science",
+   "credits": 3,
+   "matches": {
+    "13": 2
+   },
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "PPSC"
+  },
+  {
+   "code": "2501AI26",
+   "title": "Information Retrieval Systems",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS36",
+   "title": "Business Intelligence & Analytics",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "PPSC"
+  },
+  {
+   "code": "2501AI18",
+   "title": "Mining Massive Data Sets",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "DM"
+  },
+  {
+   "code": "2501CS37",
+   "title": "Health Care Data Analytics",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "PPSC"
+  },
+  {
+   "code": "2501AI19",
+   "title": "Data Visualization",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "DAE"
+  },
+  {
+   "code": "2501CS38",
+   "title": "Security & Privacy for Big Data Analytics",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS40",
+   "title": "Social Networks & Semantic Web",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS14",
+   "title": "Finance & Retail Analytics",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Data Engineering"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501IT12",
+   "title": "Flutter Fundamentals",
+   "credits": 2,
+   "matches": {},
+   "streams": [
+    "Mobile Application Development"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501IT14",
+   "title": "Web Technologies",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Mobile Application Development"
+   ],
+   "prereq": "JP"
+  },
+  {
+   "code": "2501IT15",
+   "title": "Software Testing",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Mobile Application Development"
+   ],
+   "prereq": "ASE"
+  },
+  {
+   "code": "2501IT16",
+   "title": "Software Project Management",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Mobile Application Development",
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "ASE"
+  },
+  {
+   "code": "2501IT17",
+   "title": "Mobile Operating System",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Mobile Application Development"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501AI24",
+   "title": "API & Micro Services",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Mobile Application Development"
+   ],
+   "prereq": "JP"
+  },
+  {
+   "code": "2501IT22",
+   "title": "Software Quality Assurance",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Mobile Application Development"
+   ],
+   "prereq": "ASE"
+  },
+  {
+   "code": "2501CS42",
+   "title": "Linux Administration",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501IT03",
+   "title": "Cryptography & Network Security",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS43",
+   "title": "Secure Networking",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS44",
+   "title": "Application Security",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS45",
+   "title": "Ethical Hacking & Penetration Testing",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS46",
+   "title": "Cyber Forensic",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS47",
+   "title": "Malware Analysis & Governance, Risk & Compliance",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cyber Security \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS48",
+   "title": "IT Infrastructure Management",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS49",
+   "title": "Web Engineering",
+   "credits": 2,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS50",
+   "title": "Intro to Azure& AWS DevOps",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS51",
+   "title": "Intro to Google Cloud DevOps",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS52",
+   "title": "Cloud fundamentals & DevOps",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS53",
+   "title": "Agile with DevOps fundamentals & Usage",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS54",
+   "title": "Agile based project automation with DevOps",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS55",
+   "title": "DevOps Container Services",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS56",
+   "title": "CI &CD (Continuous Integration & Continuous Development)",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS57",
+   "title": "Object Oriented Software Engineering",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Agile Methodology with DevOps \u00b7 L&T"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS68",
+   "title": "Enterprise Linux Fundamentals",
+   "credits": 2,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS58",
+   "title": "Linux System Administration",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS59",
+   "title": "Introduction to Cloud Networking",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS60",
+   "title": "Routing & Switching Essentials",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS62",
+   "title": "Advanced Cloud Networking",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS67",
+   "title": "Introduction to Cloud Computing Core Concepts",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS61",
+   "title": "Cloud Architecture & Platform Services",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS63",
+   "title": "Enterprise Cloud Infrastructure",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS69",
+   "title": "Cloud Security",
+   "credits": 4,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CS64",
+   "title": "Machine Learning Services on Cloud",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "Cloud Infrastructure"
+   ],
+   "prereq": "-"
+  },
+  {
+   "code": "2501CE66",
+   "title": "Natural Disaster Management & Mitigation",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501CE81",
+   "title": "Wastewater Management",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501CE82",
+   "title": "Integrated Solid Waste Management for a Smart City",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501CE83",
+   "title": "Watershed Management",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501EE53",
+   "title": "Electric Power Generation, Transmission C Distribution Systems",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501EE36",
+   "title": "Electric Energy Storage Systems",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501EE43",
+   "title": "Electrical safety",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501EE54",
+   "title": "Hybrid & Electric Vehicles",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ME37",
+   "title": "Solar Energy Systems",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ME58",
+   "title": "Industry 5.0 for Engineers",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ME73",
+   "title": "Organizational Behavior",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ME36",
+   "title": "Sustainable Energy Systems",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501EC97",
+   "title": "Biomedical Electronics",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501EC98",
+   "title": "Fundamentals of Wireless Communications",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501EC99",
+   "title": "Principles of Embedded Systems",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ECA0",
+   "title": "Electronics for Healthcare",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ECA1",
+   "title": "Basics of VLSI Design",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ECA2",
+   "title": "System on Chip Design",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  },
+  {
+   "code": "2501ECA3",
+   "title": "Introduction to Quantum Computing",
+   "credits": 3,
+   "matches": {},
+   "streams": [
+    "University Open Electives"
+   ],
+   "prereq": ""
+  }
+ ],
+ "cv": {
+  "code": "2501AI07",
+  "title": "Computer Vision",
+  "credits": 4,
+  "matches": {
+   "9": 10,
+   "52": 1,
+   "57": 0,
+   "59": 0,
+   "64": 1
+  }
+ },
+ "faculty": [
+  {
+   "id": 1,
+   "name": "Dr. Phani Sridhar Addepalli",
+   "role": "Assoc. Prof. & HoD",
+   "topics": "Theory of Computation(6), Internet of Things(6)"
+  },
+  {
+   "id": 2,
+   "name": "Dr. Chandra Sekhar Kolli",
+   "role": "Assoc.Prof. & Deputy HOD-1",
+   "topics": "CPP (5), Java(4), DBMS (4), Machine Learning (3)"
+  },
+  {
+   "id": 3,
+   "name": "Dr. Hari Jyothula",
+   "role": "Professor & Deputy HOD-2",
+   "topics": "Java Programming (8 times), Python Programming (5 times), CPP (6 times)"
+  },
+  {
+   "id": 4,
+   "name": "Dr. Pennada Siva Satya Prasad",
+   "role": "Asst. Professor & Deputy HOD-3",
+   "topics": "PPSC (4 times), CPP (3 times), Data Structures (5 times), Java Progaramming (6 times), Computer Networks (5 times), Cloud Computing (5times), Software Engineering (5 times), Operating Systems(4 times)."
+  },
+  {
+   "id": 5,
+   "name": "Dr. Regella Venkata Satya Lalitha",
+   "role": "Professor",
+   "topics": "Quantum AI(1), Machine learning(6)& Deep learning, Wireless networks(4), Post Quantum Cryptography, Big Data Analytics(8)"
+  },
+  {
+   "id": 6,
+   "name": "Dr. Vinjamuri Venkata Kamesh",
+   "role": "Professor",
+   "topics": "Cloud Computing(2), CPP(2)"
+  },
+  {
+   "id": 7,
+   "name": "Dr. Tatapudi Prabhakara Rao",
+   "role": "Assoc. Professor",
+   "topics": "Wireless Networks(3), Computer Networks(5), Cyber Security(3)"
+  },
+  {
+   "id": 8,
+   "name": "Dr. Subba Rao Polamuri",
+   "role": "Assoc. Professor",
+   "topics": "Machine Learning(15), Deep Learning(15), Artificial Intelligence(10), Data Warehouse and Data Mining(10), Python and Data Science(6)"
+  },
+  {
+   "id": 9,
+   "name": "Dr. S Ram Chandra Polisetty",
+   "role": "Assoc. Professor",
+   "topics": "Theory of Computation(30), Computer Vision(10), AI-ML-DL(4), Cryptography and Post Quamtum Cryptography(18) For more details, https://sites.google.com/view/dr-psr"
+  },
+  {
+   "id": 10,
+   "name": "Dr. Tirukoti Sudha Rani",
+   "role": "Asst. Professor",
+   "topics": "Data Warehousing nad Data Mining(6), Machine Learning(3), Deep Learning(2), Bioinformatics(1), Natural Langauge Processing(2), Python Programming(3), Data Analysis Essentials(1), Big Data Analytics(3), Programming using C(3), Computer Organaization(2)"
+  },
+  {
+   "id": 11,
+   "name": "Dr.Jalaiah Saikam",
+   "role": "Asst. Professor",
+   "topics": "Operating Systems(6), Computer Networks(5), Wireless Sensor Networks(3), Cyber security Essential(5), Python Programming(8), Artificial Intelligence(2), Theory of Computation(5), Compiler Design(10), Software Engineering(12)"
+  },
+  {
+   "id": 12,
+   "name": "Dr. Nagaraju Katta",
+   "role": "Asst. Professor",
+   "topics": "Java Programming(15), Data Structures(13), DBMS(12), Python Programming(6)"
+  },
+  {
+   "id": 13,
+   "name": "Dr. Appalaraju Grandhi",
+   "role": "Asst. Professor",
+   "topics": "Compiler Design(4) , TOC(3), FLAT(3), Adsa(5), data structures(4), c(2), python(4) , fundamentals of data science(2), operating systems(1), computer noetworks(2), Soft Computing(1)"
+  },
+  {
+   "id": 14,
+   "name": "Dr. K V Siva Prasad Reddy",
+   "role": "Asst. Professor",
+   "topics": "Artificial Intelligence(5), Machine Learning(3), Operating systems(5), Soft Computing(1), Python Programming(3), Big Data Analytics(4), Data structures(3), C Programming(8), Design and Analysis of Agorithms(4)"
+  },
+  {
+   "id": 15,
+   "name": "Dr. Sindhu B",
+   "role": "Asst. Professor",
+   "topics": "Java Programming(2), Artificial Intelligence(3), Machine Learning(4)"
+  },
+  {
+   "id": 16,
+   "name": "Dr.Appawala Jayanthi",
+   "role": "Asst. Professor",
+   "topics": "Operating Systems(1), java programming (3), data structures (2), c programming(5), TOC(2)"
+  },
+  {
+   "id": 17,
+   "name": "Dr. M V B Murali Krishna M",
+   "role": "Asst. Professor",
+   "topics": "Python programming(3), Operating System(5), Database management system(5), computer Networks(4), Data Structures(5), C Programming(10)"
+  },
+  {
+   "id": 18,
+   "name": "Dr.Shaik Vahida",
+   "role": "Asst. Professor",
+   "topics": "CPP(5), Operating Systems(4), IoT(3)"
+  },
+  {
+   "id": 19,
+   "name": "Dr. Abbireddy Sridhar Reddy",
+   "role": "Asst. Professor",
+   "topics": "Artificial Intelligence(2)"
+  },
+  {
+   "id": 20,
+   "name": "Dr.Chennamsetty Venkata Sivaram Prasad",
+   "role": "Asst. Professor Of Mathematics",
+   "topics": "Discrete Mathematics(10), Probability and statistics(10), linear algebra(5), vector calculus(5), integral transforms(5)"
+  },
+  {
+   "id": 21,
+   "name": "Dr. N.Visalakshi",
+   "role": "Asst. Professor",
+   "topics": "EEM(20), MEFA(20), Management Science(20), MOB(10), Engineering Economics(4)"
+  },
+  {
+   "id": 22,
+   "name": "Mr Nalla Siva Kumar",
+   "role": "Asst.Professor",
+   "topics": "Compiler Design(12), Design and Analysis of Algorithms(10), Advanced Data Structures(4), Theory of Computation(8), ADSA(3)."
+  },
+  {
+   "id": 23,
+   "name": "Mr M Kalyan Ram",
+   "role": "Asst.Professor",
+   "topics": "Artificial Intelligence(10), Machine learning(10), Operating Syatem(6), Computer Networks(6)"
+  },
+  {
+   "id": 24,
+   "name": "Gandhikota Umamahesh",
+   "role": "Asst. Professor",
+   "topics": "Operating System(5), Cloud Computing(3), Information Retrieval System(1), Network Security & Cryptography(6), Java Programming(5), Agile Software Engineering(2), Software Engineering(4), Computer Organisation(4)"
+  },
+  {
+   "id": 25,
+   "name": "Kasichainula Vydehi",
+   "role": "Asst. Professor",
+   "topics": "Database Management Systems(10), DAE(3), Compiler Design(5), Python Programming(3), Operating Systetms(1), Computer Networks(1)"
+  },
+  {
+   "id": 26,
+   "name": "Marni Srinu",
+   "role": "Asst. Professor",
+   "topics": "Java Programming(4) , Python Programming (2) , MERN Stack (2)"
+  },
+  {
+   "id": 27,
+   "name": "Ummidisetti Veera Ramesh",
+   "role": "Asst. Professor",
+   "topics": "MERN STACK(6), Deep Learning(2), Machine Learning(1), Gen Ai(1)"
+  },
+  {
+   "id": 28,
+   "name": "Ramesh Kothapalli",
+   "role": "Asst. Professor",
+   "topics": "Compiler Design(10) , TOC(8)."
+  },
+  {
+   "id": 29,
+   "name": "Rananki Padma Sri",
+   "role": "Asst. Professor",
+   "topics": "Mern Stack(3), Java Programming(1), OOAD(2), Data Science(1)"
+  },
+  {
+   "id": 30,
+   "name": "Ravikumar Inakoti",
+   "role": "Asst. Professor",
+   "topics": "Theory of Computation(3), Compiler Design(4), Database Management Systems(5), Advanced Data Structures and Algorithms(3)"
+  },
+  {
+   "id": 31,
+   "name": "Kavitapu Nagasivasankara Varaprasad",
+   "role": "Asst. Professor",
+   "topics": "DAA(8), TOC(8), Compiler Design(6), Computer Networks(8), Image Processing(4), Machine Learnig(2), Deep Learning(2)"
+  },
+  {
+   "id": 32,
+   "name": "Jyothula Vidya",
+   "role": "Asst. Professor",
+   "topics": "Machine Learning(3), Artificial Intelligence(1), Operating System(4), Big Data Analytics(2), DWDM(3), Deep Learning(5)"
+  },
+  {
+   "id": 33,
+   "name": "Kagithapu Rajendra",
+   "role": "Asst. Professor",
+   "topics": "Agile Software Engineering(3), Database Management Systems(1), DAE(1), Operating Systetms(1)"
+  },
+  {
+   "id": 34,
+   "name": "Dodda Venkata Reddy",
+   "role": "Asst. Professor",
+   "topics": "Data Structures(6), DBMS(10), Java Programming(10), Operating system(6), computer netwroks(5), Advanced Data structures and algorithm analysis(10)"
+  },
+  {
+   "id": 35,
+   "name": "U P Kumar Chaturvedula",
+   "role": "Asst. Professor",
+   "topics": "Artificial Intelligence(4)"
+  },
+  {
+   "id": 36,
+   "name": "Talluri Hari Babu",
+   "role": "Asst. Professor",
+   "topics": "Compiler Design(3), Theory of Computation(4), Artificaill Intrellgence (3), Natural Language Processing (4)"
+  },
+  {
+   "id": 37,
+   "name": "Koneti Durga Bhavani",
+   "role": "Asst. Professor",
+   "topics": "DBMS(1), Operating System(6), C programming (3)"
+  },
+  {
+   "id": 38,
+   "name": "Malakala Mani Ratnam",
+   "role": "Asst. Professor",
+   "topics": "Data Structures(1), DBMS(2), Java Programming(1), Advanced Data structures and algorithm analysis(1), Artificial intelligence(1)"
+  },
+  {
+   "id": 39,
+   "name": "Paramalla Bhuvana Sai",
+   "role": "Asst. Professor",
+   "topics": "Java Programming(1), OS(1), CPP(1), DBMS(1)"
+  },
+  {
+   "id": 40,
+   "name": "Mallidi.Venkata Ajay Kumar Reddy",
+   "role": "Asst. Professor",
+   "topics": "OOAD USING UML (1), JAVA PROGRAMMING(0), MACHINE LEARNING(0), MERN STACK(0)"
+  },
+  {
+   "id": 41,
+   "name": "Ponnada.Latha Sree",
+   "role": "Asst. Professor",
+   "topics": "Cyber Security(1), Design and Analysis of algorithms (2)IoT(1), Data Structures(2)"
+  },
+  {
+   "id": 42,
+   "name": "Chinnari Mrudula Pothula",
+   "role": "Asst. Professor",
+   "topics": "C Programming(5), C++(6), Java Programming(4), Operating Systems(3), DataStructures(4), Computer Networks(4)"
+  },
+  {
+   "id": 43,
+   "name": "Kadiyala Bhavani",
+   "role": "Asst. Professor",
+   "topics": "Agile Software Engineering(5), Operating Systetms(2), MERN stack(2)"
+  },
+  {
+   "id": 44,
+   "name": "Mirthipati Satyavathi",
+   "role": "Asst. Professor",
+   "topics": "Java Programming(0), Python Programming(0), Advanced data structures and alogorithm analysis(ADSAA)(1), Data Analysis Essentials(1)"
+  },
+  {
+   "id": 45,
+   "name": "Surimalli Koteswara Rao",
+   "role": "Asst. Professor",
+   "topics": "Prompt Engineering & GenAI(0), Natural Language Processing(1), Python Programming(1), Data Analysis Essentials(1)"
+  },
+  {
+   "id": 46,
+   "name": "Kancharla Nagababu",
+   "role": "Asst. Professor",
+   "topics": "Java Programming(5), DBMS(5), Data Structures(4)"
+  },
+  {
+   "id": 47,
+   "name": "Gadi Mounica",
+   "role": "Asst. Professor",
+   "topics": "C Programming(5), CPP(2), Java Programming(2), Advanced DataStructures(4), Data Mining(1)"
+  },
+  {
+   "id": 48,
+   "name": "Motupalli Kiran Bhagavan",
+   "role": "Asst. Professor",
+   "topics": "C Programming (2), C++(0), Java Programming(2), Database management systems(1), Advanced DataStructures(2), MERN stack(0), Hadoop & Big data(0)"
+  },
+  {
+   "id": 49,
+   "name": "J Lalu Prasad",
+   "role": "Asst. Professor",
+   "topics": "C++(5), JAVA(7), Hadoop & Big data(4), Python(5), Machine & Deep learning(4)."
+  },
+  {
+   "id": 50,
+   "name": "B.Satya Lakshmi",
+   "role": "Asst. Professor",
+   "topics": "Database management systems (2), Advanced DataStructures (4), Compiler Design (1)"
+  },
+  {
+   "id": 51,
+   "name": "Konala Padmavathi",
+   "role": "Asst. Professor",
+   "topics": "DBMS(8), Java (5), Python (4), C++(8), Computer Networks(8), Compiler Design(9), ToC(6), Deep Learning(6), Machine Learning(3), OOAD(3), C (8), MFCS(3), SE(2), Devops(1), ADSAA(4), Design and Analysis of Algorithms(4)"
+  },
+  {
+   "id": 52,
+   "name": "Gubbala Mounika",
+   "role": "Asst. Professor",
+   "topics": "C++(1), Java(2), DBMS(2), Software engineering(1), Computer vision(1)"
+  },
+  {
+   "id": 53,
+   "name": "Mugi Satish",
+   "role": "Asst. Professor",
+   "topics": "Soft Computing(1), Deep Learning (1), Machine learning(1), Python(1), Data Science(1), Data Mining(1)"
+  },
+  {
+   "id": 54,
+   "name": "Mynam Sushmadevi",
+   "role": "Asst. Professor",
+   "topics": "C(7), python(4), Data Structures(1), ADSAA (6), Java Programming(1), Data Mining(2), Operating Systems(2), OOAD(3), CPP(1), DBMS(1)"
+  },
+  {
+   "id": 55,
+   "name": "Chikkala Lova Lakshmi",
+   "role": "Asst. Professor",
+   "topics": "Programming in C(3), python(1), Data Structures(1), Advanced data structures and algorithm analysis(1)"
+  },
+  {
+   "id": 56,
+   "name": "Nookala Jaya Pavani",
+   "role": "Asst. Professor",
+   "topics": "Java Programming(1), OS(0), CPP(1), C programming(1), Big Data(1), Computer Fundamentals(1)"
+  },
+  {
+   "id": 57,
+   "name": "Boya Lingaiahgari Soma Naidu",
+   "role": "Asst. Professor",
+   "topics": "DBMS(2), JAVA PROGRAMMING(1), COMPUTER VISION(0)"
+  },
+  {
+   "id": 58,
+   "name": "Sallagolusula Venkata Pavan Kumar",
+   "role": "Asst. Professor",
+   "topics": "IoT(0), CI /CD DEVOPS(0), operating system(1), C programming(1), Data Structures(1)"
+  },
+  {
+   "id": 59,
+   "name": "Kolaparthi Sai Meenakshi",
+   "role": "Asst. Professor",
+   "topics": "DBMS(1), Java Programming(2), Operating Systems(3), MERN Stack(1) , COMPUTER VISION(0), Python(2).Computer Networks(2), Web Technologies(3), Data Communication and Computer Networks(1)"
+  },
+  {
+   "id": 60,
+   "name": "Rapaka Rahul",
+   "role": "Asst. Professor",
+   "topics": "ADSAA(1), ASE(1), ToC(2)"
+  },
+  {
+   "id": 61,
+   "name": "Arasada Rakesh",
+   "role": "Asst. Professor",
+   "topics": "Mern Stack(0), Deep Learning(0), Machine Learning(1), Internet of Things(0), Data Mining(0)"
+  },
+  {
+   "id": 62,
+   "name": "Alla Devi Prasanthi",
+   "role": "Asst. Professor",
+   "topics": "Theroy of computation(0), Big data analytics(0), Compiler design(1), Machine Learning(0), Deep Learning(0), Operating System(0)"
+  },
+  {
+   "id": 63,
+   "name": "Kaki.Ashok Teja",
+   "role": "Asst. Professor",
+   "topics": "Agentic AI[RAG] (1), LLM Benchmarking(0), Machine Learning(0), DL(0), RL (0) Data Analysis (1), Visit my portfolio https://sites.google.com/view/ashoktejakakiportfolio/full-page-embed"
+  },
+  {
+   "id": 64,
+   "name": "Kunduru Nirosha",
+   "role": "Asst. Professor",
+   "topics": "C Programming(4) , Data Structures(4), Operating Systems(5), Computer Networks(6), Python Programming(4), Java Programming(1), Artificial Intelligence(4), Devops(1), Machine Learning(1), Software Engineering(2), Big Data Analytics(1), Computer Vision(1), OOAD(1), Agile Methodology(1)"
+  }
+ ]
+}

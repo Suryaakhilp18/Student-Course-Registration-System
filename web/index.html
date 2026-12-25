@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Portal | Aditya University</title><link rel="icon" href="/seal.png"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<header><div class="brand"><img src="seal.png" alt=""><b>ADITYA<small>UNIVERSITY</small></b></div><span class="headlabel">School of Computing</span><a href="https://www.adityauniversity.in/" target="_blank" rel="noopener">University website ↗</a></header>
+<section id="intro"><img src="campus.svg" alt=""><div><strong>Aditya University</strong><p>Surampalem · Andhra Pradesh</p><i></i></div><button id="skip">Skip intro →</button></section>
+<section id="welcome" hidden><div class="art"><div><small>ADITYA UNIVERSITY &nbsp; / &nbsp; SURAMPALEM</small><h1>Course registration</h1><p>B.Tech · Computer Science and Engineering</p></div></div>
+<div class="login"><form id="login"><small>STUDENT PORTAL</small><h1>Welcome back</h1><p>Sign in to manage your courses and timetable.</p>
+<label>Roll number<input name="roll" placeholder="Enter your roll number" required autocomplete="username"></label>
+<label>Password<span class="pass"><input type="password" name="password" placeholder="Enter your password" autocomplete="current-password" required><button id="show" type="button">Show</button></span></label>
+<p role="alert" class="error"></p><button class="primary wide">Sign in &nbsp; →</button><p class="foot">Independent student demo · Use demo credentials only</p></form></div></section>
+<section id="portal" hidden><aside><div class="profile"><b>PA</b><div>P. Surya Akhil<sub>25B11CS717</sub></div></div><nav></nav><button id="logout">Sign out ↗</button></aside>
+<main><div class="line"><div><small>COMPUTER SCIENCE AND ENGINEERING</small><h1 id="title"></h1></div><select id="semester" aria-label="Semester"></select></div><div id="page"></div></main></section>
+<dialog><button id="close" aria-label="Close">×</button><div id="detail"></div></dialog><div id="toast" role="status" hidden></div>
+</body></html>
