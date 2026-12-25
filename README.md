@@ -3,12 +3,14 @@
 <p align="center">A student-built course planner for Aditya University’s 2025 B.Tech CSE curriculum.</p>
 
 <p align="center">
-  <a href="#try-the-demo"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-0D427D?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://student-course-registration-system-khaki.vercel.app/"><img alt="Try the demo" src="https://img.shields.io/badge/Try_the_demo-0D427D?style=for-the-badge&logo=vercel&logoColor=white"></a>
   <a href="https://github.com/Suryaakhilp18/Student-Course-Registration-System/archive/refs/heads/main.zip"><img alt="Download source" src="https://img.shields.io/badge/Download_source-D25817?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="#run-locally"><img alt="Local setup" src="https://img.shields.io/badge/Local_setup-156A58?style=for-the-badge"></a>
 </p>
 
 ## Try the demo
+
+[Open the live course registration portal](https://student-course-registration-system-khaki.vercel.app/)
 
 Use the demo credentials provided by the project owner. This independent academic project has no connection to the university registration service. Never enter a university password.
 
