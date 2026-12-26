@@ -81,9 +81,28 @@ function signout(){
  modal.close();$('#portal').hidden=true;$('#welcome').hidden=false;$('#login').reset();page.innerHTML='';detail.innerHTML=''
  $('#login').password.type='password';$('#show').textContent='Show'
 }
-function enter(){$('#intro').hidden=true;$('#welcome').hidden=false}
-const timer=setTimeout(enter,8000)
-$('#skip').onclick=()=>{clearTimeout(timer);enter()}
+const intro = $('#intro')
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+function enter(){
+ clearTimeout(timer)
+ intro.hidden = true
+ $('#welcome').hidden = false
+}
+const timer = setTimeout(enter, reduced ? 1500 : 9900)
+$('#skip').onclick = enter
+if(!reduced){
+ const photos = [...intro.querySelectorAll('.shot')]
+ Promise.race([
+  Promise.allSettled(photos.map(photo => photo.decode())),
+  new Promise(resolve => setTimeout(resolve, 650))
+ ]).then(()=>{
+  if(intro.hidden) return
+  intro.classList.add('playing')
+  intro.onanimationend = event => {
+   if(event.animationName === 'land') enter()
+  }
+ })
+}
 $('#show').onclick=e=>{
  const p=$('#login').password
  p.type=p.type==='password'?'text':'password';e.target.textContent=p.type==='password'?'Show':'Hide'

@@ -2,7 +2,31 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Portal | Aditya University</title><link rel="icon" href="/seal.png"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
 <body>
 <header><div class="brand"><img src="university.svg" alt="Aditya University"></div><span class="headlabel">School of Computing</span><a href="https://www.adityauniversity.in/" target="_blank" rel="noopener">University website ↗</a></header>
-<section id="intro"><img class="shot aerial" src="aerial.webp" alt="" fetchpriority="high"><img class="shot walk" src="walk.webp" alt=""><img class="shot gate" src="gate.webp" alt=""><span class="light"></span><div><small>SCHOOL OF COMPUTING</small><strong>Aditya University</strong><p>Surampalem · Andhra Pradesh</p><i></i></div><button id="skip">Skip intro →</button></section>
+<section id="intro" aria-label="Aditya University campus">
+  <div class="film" aria-hidden="true">
+    <img class="shot courtyard" src="aerial.webp" alt="" fetchpriority="high">
+    <img class="shot trees" src="walk.webp?v=campus" alt="">
+    <img class="shot horizon" src="gate.webp?v=campus" alt="">
+    <div class="shade"></div>
+    <svg class="aperture" viewBox="0 0 1000 500" preserveAspectRatio="xMidYMid meet">
+      <defs><mask id="letters" maskUnits="userSpaceOnUse" x="-5000" y="-5000" width="11000" height="11000">
+        <rect x="-5000" y="-5000" width="11000" height="11000" fill="white"/>
+        <text x="500" y="304" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="206" letter-spacing="8" textLength="826" lengthAdjust="spacingAndGlyphs" fill="black">ADITYA</text>
+      </mask></defs>
+      <rect x="-5000" y="-5000" width="11000" height="11000" fill="#021020" fill-opacity=".89" mask="url(#letters)"/>
+      <text x="511" y="373" fill="#ffe0a1" font-size="28" text-anchor="middle" letter-spacing="22">UNIVERSITY</text>
+    </svg>
+    <div class="sun"></div>
+    <div class="place">Surampalem <span>Andhra Pradesh, India</span></div>
+    <div class="finale">
+      <div class="signature">School of Computing</div>
+      <div class="title">Aditya University</div>
+      <div class="glint"></div>
+      <div class="caption">Course Registration</div>
+    </div>
+  </div>
+  <button id="skip">Skip intro &nbsp; &#8250;</button>
+</section>
 <section id="welcome" hidden><div class="art"><div><small>ADITYA UNIVERSITY &nbsp; / &nbsp; SURAMPALEM</small><h1>Course registration</h1><p>B.Tech · Computer Science and Engineering</p></div></div>
 <div class="login"><form id="login"><small>STUDENT PORTAL</small><h1>Welcome back</h1><p>Sign in to manage your courses and timetable.</p>
 <label>Roll number<input name="roll" placeholder="Enter your roll number" required autocomplete="username"></label>
