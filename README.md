@@ -16,7 +16,7 @@ Use the demo credentials provided by the project owner. This independent academi
 
 - Open **Home** to review the 10 semester IV registrations and 22 credits.
 - In **Faculty directory**, filter by Java Programming and compare teaching counts. Each number represents times taught, not years of experience.
-- Switch to **Semester III**, open **Course registration**, select Database Management Systems and apply the sample faculty and periods. All six meetings appear in **Timetable**.
+- Semesters I to III show previous registrations with course names, codes and credits. Semester IV reserves Wednesday through Friday mornings and Saturday afternoons for TH, Saturday mornings for CRT, and 12:10 to 13:10 daily for lunch.
 - Edit an existing registration, change faculty or drop a course. The database rejects duplicate courses and overlapping periods.
 - Explore all eight semesters, seven minor streams and open electives under **Curriculum**.
 
@@ -58,3 +58,4 @@ Install Playwright and Chrome, set the local `DEMO` environment variable to the 
 
 **Author** · P. Surya Akhil · Computer Science and Engineering
 
+The opening sequence, sign-in panel and dashboard use the official logo and campus photography from [Aditya University](https://www.adityauniversity.in/) and its [university overview](https://www.adityauniversity.in/about-us/overview).

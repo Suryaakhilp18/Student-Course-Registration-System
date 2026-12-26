@@ -38,11 +38,12 @@ public class Portal {
     // Rebuild a browser's demo schedule in one transaction. Never share its changes with another request.
     static void restore(String saved)throws Exception{
         if(saved==null)return;
-        run("DELETE FROM registration WHERE roll=?",ROLL);
+        run("DELETE FROM registration WHERE roll=? AND slot<>'CRT-APT'",ROLL);
         if(saved.isEmpty())return;
         for(String row:saved.split(";")){
             String[] p=row.split(":",-1);
             if(p.length!=5)throw new IllegalArgumentException("Invalid saved schedule.");
+            if(semesters.getOrDefault(p[0],4)<4 || p[0].equals("CRT-APT"))continue;
             change("add",Map.of("slot",p[0],"code",p[1],"teacher",p[2],"time",p[3],"extra",p[4]));
         }
     }
@@ -103,12 +104,33 @@ public class Portal {
                 int time=0;
                 for(var c:((List<List<Map<String,Object>>>)data.get("plan")).get(3)){
                     String slot=(String)c.get("code");
-                    int period=time++ * 4;
+                    int period=new int[]{0,35,8,12,17,20,24,26,31,34}[time++];
                     run("INSERT INTO registration VALUES(?,?,?,?,?,?,?)",ROLL,4,slot,allowed.get(slot).getFirst(),null,period,slot.equals("E1")?4:c.get("credits"));
                     run("INSERT INTO meeting VALUES(?,?,?,?)",ROLL,slot,4,period);
                 }
             }
         }
+        // Migrate pre-existing demo slots before applying the weekly reservations.
+        List<String> displaced=new ArrayList<>();
+        try(var p=query("SELECT slot,period_id FROM registration WHERE semester=4");var r=p.executeQuery()){
+            while(r.next())if(reserved(r.getInt(2))||r.getString(1).equals("CRT-APT"))displaced.add(r.getString(1));
+        }
+        run("DELETE FROM meeting WHERE semester=4 AND period_id IN (14,15,16,21,22,23,28,29,30,35,36,37,38,39,40,41)");
+        run("DELETE FROM registration WHERE slot='CRT-APT'");
+        for(String slot:displaced){
+            if(slot.equals("CRT-APT"))continue;
+            for(int i=0;i<35;i++){
+                if(reserved(i))continue;
+                try(var p=query("SELECT slot FROM meeting WHERE semester=4 AND period_id=?",i);var r=p.executeQuery()){
+                    if(r.next())continue;
+                }
+                run("UPDATE registration SET period_id=? WHERE slot=?",i,slot);
+                run("INSERT INTO meeting VALUES(?,?,4,?)",ROLL,slot,i);
+                break;
+            }
+        }
+        run("INSERT INTO registration VALUES(?,4,'CRT-APT','CRT-APT',NULL,35,0)",ROLL);
+        for(int i=35;i<38;i++)run("INSERT INTO meeting VALUES(?,'CRT-APT',4,?)",ROLL,i);
         db.commit();
         Runtime.getRuntime().addShutdownHook(new Thread(()->{try{db.close();}catch(Exception ignored){}}));
     }
@@ -131,10 +153,12 @@ public class Portal {
         }
         return rows;
     }
+    static boolean reserved(int i){return i>=35 || i>=14 && i%7<3;}
     static void change(String action,Map<String,String> form) throws Exception {
         String slot=form.getOrDefault("slot",""),code=form.getOrDefault("code","");
         if(!allowed.containsKey(slot))throw new IllegalArgumentException("Invalid course.");
         int sem=semesters.get(slot);
+        if(sem<4 || slot.equals("CRT-APT"))throw new IllegalArgumentException("This registration is fixed.");
         if(action.equals("drop")){
             try(var p=query("DELETE FROM registration WHERE roll=? AND slot=?",ROLL,slot)){
                 if(p.executeUpdate()!=1)throw new IllegalArgumentException("Registration already removed.");
@@ -144,6 +168,7 @@ public class Portal {
         if(!allowed.get(slot).contains(code))throw new IllegalArgumentException("Select an eligible course.");
         int id=Integer.parseInt(form.getOrDefault("teacher","0")),time=Integer.parseInt(form.getOrDefault("time","-1"));
         var course=courses.get(code);
+        if(sem==4 && reserved(time))throw new IllegalArgumentException("Period reserved for TH or CRT.");
         if(time<0||time>=42 || (id!=0 && !((Map<?,?>)course.get("matches")).containsKey(""+id)))
             throw new IllegalArgumentException("Choose a listed instructor and time.");
         Object credits=slot.equals("E1")&&code.equals("2501AI07")?4:course.get("credits");
@@ -157,6 +182,7 @@ public class Portal {
         for(String part:form.getOrDefault("extra","").split(",")){
             if(part.isEmpty())continue;
             int t=Integer.parseInt(part);
+            if(sem==4 && reserved(t))throw new IllegalArgumentException("Period reserved for TH or CRT.");
             if(t<0||t>=42)throw new IllegalArgumentException("Unknown period.");
             times.add(t);
         }
@@ -218,11 +244,11 @@ public class Portal {
                 String path=x.getRequestURI().getPath();
                 if(path.startsWith("/api/")){api(x,path.substring(5));return;}
                 if(path.equals("/"))path="/index.html";
-                if(!path.matches("/(index\\.html|app\\.js|style\\.css|seal\\.png|campus\\.svg|photos/[0-9]+\\.jpg)")){send(x,404,"Not found");return;}
+                if(!path.matches("/(index\\.html|app\\.js|style\\.css|seal\\.png|university\\.svg|(gate|aerial|walk)\\.webp|photos/[0-9]+\\.jpg)")){send(x,404,"Not found");return;}
                 byte[] b=Files.readAllBytes(Path.of("web"+path));
                 String type=switch(path.substring(path.lastIndexOf('.')+1)){
                     case "js"->"text/javascript"; case "css"->"text/css"; case "svg"->"image/svg+xml";
-                    case "jpg"->"image/jpeg"; case "png"->"image/png";default->"text/html; charset=utf-8";};
+                    case "webp"->"image/webp";case "jpg"->"image/jpeg"; case "png"->"image/png";default->"text/html; charset=utf-8";};
                 x.getResponseHeaders().set("Content-Type",type);
                 x.sendResponseHeaders(200,b.length);x.getResponseBody().write(b);
             }catch(Exception e){e.printStackTrace();try{send(x,500,"Unable to process request.");}catch(Exception ignored){}}

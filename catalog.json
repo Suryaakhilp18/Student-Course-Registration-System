@@ -2,18 +2,6 @@
  "plan": [
   [
    {
-    "code": "2501MA01",
-    "title": "Linear Algebra & Calculus",
-    "credits": 3,
-    "matches": {}
-   },
-   {
-    "code": "2501PH02",
-    "title": "Modern Physics",
-    "credits": 3,
-    "matches": {}
-   },
-   {
     "code": "2501CS01",
     "title": "Programming for Problem Solving Using C",
     "credits": 4,
@@ -37,9 +25,27 @@
     }
    },
    {
+    "code": "2501EC95",
+    "title": "Digital Logic Design",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501EN01",
+    "title": "Essential Cognitive Skills for Engineers-I",
+    "credits": 1,
+    "matches": {}
+   },
+   {
     "code": "2501IT01",
     "title": "Business Intelligence Lab",
     "credits": 2,
+    "matches": {}
+   },
+   {
+    "code": "2501MA01",
+    "title": "Linear Algebra & Calculus",
+    "credits": 3,
     "matches": {}
    },
    {
@@ -49,15 +55,9 @@
     "matches": {}
    },
    {
-    "code": "2501EC95",
-    "title": "Digital Logic Design",
+    "code": "2501PH02",
+    "title": "Modern Physics",
     "credits": 3,
-    "matches": {}
-   },
-   {
-    "code": "2501EN01",
-    "title": "Essential Cognitive Skills for Engineers",
-    "credits": 1,
     "matches": {}
    },
    {
@@ -69,9 +69,9 @@
   ],
   [
    {
-    "code": "2501MA02",
-    "title": "Differential Equations & Vector Calculus",
-    "credits": 3,
+    "code": "2501AC01",
+    "title": "Environmental Science",
+    "credits": 0,
     "matches": {}
    },
    {
@@ -101,6 +101,24 @@
     }
    },
    {
+    "code": "2501CS71",
+    "title": "Computer Organization & Architecture",
+    "credits": 3,
+    "matches": {}
+   },
+   {
+    "code": "2501EE01",
+    "title": "Basic Electrical & Electronics Engineering",
+    "credits": 4,
+    "matches": {}
+   },
+   {
+    "code": "2501EN02",
+    "title": "Advanced Cognitive Skills for Engineers",
+    "credits": 1,
+    "matches": {}
+   },
+   {
     "code": "2501IT42",
     "title": "Programming with Python",
     "credits": 4,
@@ -126,21 +144,9 @@
     }
    },
    {
-    "code": "2501CS71",
-    "title": "Computer Organization & Architecture",
+    "code": "2501MA02",
+    "title": "Differential Equations & Vector Calculus",
     "credits": 3,
-    "matches": {}
-   },
-   {
-    "code": "2501EE01",
-    "title": "Basic Electrical & Electronics Engineering",
-    "credits": 4,
-    "matches": {}
-   },
-   {
-    "code": "2501EN02",
-    "title": "Advanced Cognitive Skills for Engineers",
-    "credits": 1,
     "matches": {}
    },
    {
@@ -154,22 +160,21 @@
     "title": "Employability Skills - I",
     "credits": 0,
     "matches": {}
-   },
-   {
-    "code": "2501AC01",
-    "title": "Environmental Science",
-    "credits": 0,
-    "matches": {}
    }
   ],
   [
    {
-    "code": "2501MA08",
-    "title": "Discrete Mathematics",
-    "credits": 3,
+    "code": "2501AC02",
+    "title": "Constitution of India",
+    "credits": 0,
+    "matches": {}
+   },
+   {
+    "code": "2501AI06",
+    "title": "Data Analysis Essentials",
+    "credits": 2,
     "matches": {
-     "20": 10,
-     "51": 3
+     "44": -1
     }
    },
    {
@@ -192,6 +197,22 @@
      "54": 1,
      "56": 1,
      "16": -1
+    }
+   },
+   {
+    "code": "2501CS10",
+    "title": "Advanced Data Structures & Algorithm Analysis",
+    "credits": 3,
+    "matches": {
+     "13": 5,
+     "22": 4,
+     "47": 4,
+     "48": 2,
+     "50": 4,
+     "51": 4,
+     "54": 6,
+     "60": 1,
+     "41": -1
     }
    },
    {
@@ -232,19 +253,12 @@
     }
    },
    {
-    "code": "2501CS10",
-    "title": "Advanced Data Structures & Algorithm Analysis",
+    "code": "2501MA08",
+    "title": "Discrete Mathematics",
     "credits": 3,
     "matches": {
-     "13": 5,
-     "22": 4,
-     "47": 4,
-     "48": 2,
-     "50": 4,
-     "51": 4,
-     "54": 6,
-     "60": 1,
-     "41": -1
+     "20": 10,
+     "51": 3
     }
    },
    {
@@ -254,20 +268,6 @@
     "matches": {
      "26": -1
     }
-   },
-   {
-    "code": "2501AI06",
-    "title": "Data Analysis Essentials",
-    "credits": 2,
-    "matches": {
-     "44": -1
-    }
-   },
-   {
-    "code": "2501AC02",
-    "title": "Constitution of India",
-    "credits": 0,
-    "matches": {}
    }
   ],
   [
@@ -287,7 +287,9 @@
     "code": "2501MA09",
     "title": "Probability & Statistics",
     "credits": 3,
-    "matches": {}
+    "matches": {
+     "20": 10
+    }
    },
    {
     "code": "2501IT06",
