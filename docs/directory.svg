@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-labelledby="title">
+<title id="title">Faculty directory walkthrough. The department has 64 profiles. Java Programming matches 24. Two taught it at least ten times.</title>
+<style>
+ text{font-family:Arial,sans-serif;fill:#ecf4ff;font-size:23px}
+ .num{font-size:63px;font-weight:bold;fill:#ffca80}
+ .over{font-size:18px;letter-spacing:3px;fill:#aac5e1;font-weight:bold}
+ .card{fill:#0c2b4a;stroke:#315271;stroke-width:2;animation:focus 9s ease infinite}
+ .second{animation-delay:-6s}.third{animation-delay:-3s}
+ @keyframes focus{0%,27%{stroke:#ffb452;fill:#154474}34%,94%{stroke:#315271;fill:#0c2b4a}}
+ .pulse{animation:step 9s ease infinite}
+ @keyframes step{0%,27%{transform:translateX(0)}34%,60%{transform:translateX(390px)}67%,93%{transform:translateX(780px)}96%{opacity:0}100%{opacity:0}}
+ @media(prefers-reduced-motion:reduce){.pulse,.card{animation:none}}
+</style>
+<rect width="1200" height="250" rx="18" fill="#061a33"/>
+<g transform="translate(30 22)">
+<rect class="card " width="360" height="180" rx="12"/>
+<text x="26" y="39" class="over">01   /   DEPARTMENT</text>
+<text x="24" y="110" class="num">64</text>
+<text x="26" y="150">All faculty profiles</text>
+</g>
+<g transform="translate(420 22)">
+<rect class="card second" width="360" height="180" rx="12"/>
+<text x="26" y="39" class="over">02   /   SUBJECT</text>
+<text x="24" y="110" class="num">24</text>
+<text x="26" y="150">Java Programming</text>
+</g>
+<g transform="translate(810 22)">
+<rect class="card third" width="360" height="180" rx="12"/>
+<text x="26" y="39" class="over">03   /   TIMES TAUGHT</text>
+<text x="24" y="110" class="num">2</text>
+<text x="26" y="150">10 or more times</text>
+</g>
+<path d="M210 226h780" stroke="#476380" stroke-width="2"/>
+<path d="M210 226h1m389 0h1m389 0h1" stroke="#91b1cb" stroke-width="9" stroke-linecap="round"/>
+<circle class="pulse" cx="210" cy="226" r="8" fill="#ffad47"/>
+</svg>
